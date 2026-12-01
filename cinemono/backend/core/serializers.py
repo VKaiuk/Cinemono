@@ -42,7 +42,7 @@ class RegistrationSerializer(serializers.ModelSerializer):
         )
 
 class LoginSerializer(serializers.Serializer):
-    email = serializers.EmailField()
+    email = serializers.EmailField(write_only=True)
     password = serializers.CharField(write_only=True)
 
     def validate(self, attrs):

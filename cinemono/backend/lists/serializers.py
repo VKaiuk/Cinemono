@@ -11,6 +11,10 @@ class MovieSerializer(serializers.ModelSerializer):
         model = Movie
         fields = ["id", "movie_id", "movie_title", "poster_url"]
 
+        extra_kwargs = {
+            "movie_id": {"validators": []}
+        }
+
 class CustomListSerializer(serializers.ModelSerializer):
     movies = MovieSerializer(many=True, read_only=True)
     class Meta:

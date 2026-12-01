@@ -48,10 +48,15 @@ INSTALLED_APPS = [
 ]
 
 AUTH_USER_MODEL = "core.CustomUser"
+
 REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": (
         "rest_framework_simplejwt.authentication.JWTAuthentication",
     ),
+    "DEFAULT_THROTTLE_RATES": {
+        "user": "200/hour",
+        "anon": "50/hour"
+    },
 }
 
 from datetime import timedelta

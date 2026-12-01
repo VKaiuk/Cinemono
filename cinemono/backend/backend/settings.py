@@ -44,6 +44,7 @@ INSTALLED_APPS = [
 
     'core',
     'lists',
+    'movies',
 ]
 
 AUTH_USER_MODEL = "core.CustomUser"

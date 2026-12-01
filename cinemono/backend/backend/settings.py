@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     'rest_framework_simplejwt',
 
     'core',
+    'lists',
 ]
 
 AUTH_USER_MODEL = "core.CustomUser"
